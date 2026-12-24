@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rohan243.github.io/roshe-consultancy/sitemap.xml
